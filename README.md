@@ -35,8 +35,6 @@ I decided to check other users first, just in case (maybe we would find somethin
 
 But there’s only `merlin`, and although I grabbed the first flag this doesn’t get us further.
 
-<img width="940" height="409" alt="image" src="https://github.com/user-attachments/assets/cd558a47-d9c0-4388-aa14-75f7bd32d5fb" />
-
 
 I downloaded the files to my home VM and, since there are no other options, bruteforced for a passphrase:
 
